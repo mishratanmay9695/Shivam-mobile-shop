@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Shivam Mobile Shop | Sitapur</title>
+  <style>
+    :root{--gold:#e7bd62;--bg:#090909;--card:#171717;--muted:#bdb7aa}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topbar{padding:10px 5%;background:#111;border-bottom:1px solid #302719;color:var(--muted);font-size:13px;text-align:center}
+    header{padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;position:sticky;top:0;background:#090909ee;backdrop-filter:blur(10px);z-index:10;border-bottom:1px solid #28231a}
+    .brand{font-weight:900;letter-spacing:1px;color:var(--gold);font-size:18px}
+    nav{display:flex;gap:18px;font-size:14px}
+    nav a:hover{color:var(--gold)}
+    .hero{padding:72px 6% 65px;text-align:center;background:radial-gradient(ellipse at top,#3a2a13 0%,#17120b 35%,#090909 75%)}
+    .tag{display:inline-block;border:1px solid #80652f;color:var(--gold);padding:6px 13px;border-radius:30px;font-size:12px;letter-spacing:1px}
+    h1{font-size:clamp(34px,8vw,62px);line-height:1.1;margin:20px 0 14px}
+    h1 span{color:var(--gold)}
+    .hero p{color:var(--muted);max-width:620px;margin:0 auto 25px}
+    .buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;border:1px solid var(--gold);background:var(--gold);color:#16110a}
+    .btn.outline{background:transparent;color:var(--gold)}
+    section{padding:55px 6%}
+    .section-title{text-align:center;margin-bottom:28px}
+    .section-title h2{font-size:29px}
+    .section-title p{color:var(--muted);font-size:14px;margin-top:5px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1050px;margin:auto}
+    .card{background:linear-gradient(145deg,#1b1b1b,#111);border:1px solid #332b1d;border-radius:14px;padding:22px}
+    .icon{font-size:34px;margin-bottom:10px}
+    .card h3{color:var(--gold);margin-bottom:8px}
+    .card p,.card li{color:var(--muted);font-size:14px}
+    .card ul{padding-left:18px;margin-top:8px}
+    .products{background:#101010}
+    .product-card{background:#191919;border:1px solid #302719;border-radius:12px;padding:20px;text-align:center}
+    .product-icon{font-size:42px;background:#252016;border-radius:10px;padding:18px;margin-bottom:12px}
+    .product-card h3{color:#fff}
+    .product-card p{color:var(--muted);font-size:13px;margin:5px 0 12px}
+    .small-btn{display:inline-block;border:1px solid #80652f;color:var(--gold);padding:8px 13px;border-radius:7px;font-size:13px}
+    .contact-box{max-width:760px;margin:auto;text-align:center;background:linear-gradient(135deg,#211a0e,#121212);border:1px solid #6a5127;border-radius:16px;padding:30px 20px}
+    .contact-box p{color:var(--muted);margin:8px 0 20px}
+    footer{text-align:center;padding:22px;color:#928b7e;border-top:1px solid #28231a;font-size:13px}
+    .note{font-size:12px;color:#9b9488;margin-top:16px}
+    @media(max-width:600px){header{align-items:flex-start;flex-direction:column}nav{gap:13px;flex-wrap:wrap;font-size:13px}.hero{padding-top:55px}section{padding:45px 5%}}
+  </style>
+</head>
+<body>
+  <div class="topbar">📍 Sitapur, Uttar Pradesh &nbsp; | &nbsp; Mobile Sales • Repairing • Accessories</div>
+  <header>
+    <a class="brand" href="#home">SHIVAM MOBILE SHOP</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#mobiles">Mobiles</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <span class="tag">YOUR TRUSTED MOBILE SHOP</span>
+      <h1>Smart Phones.<br><span>Smart Service.</span></h1>
+      <p>नए मोबाइल फोन, मोबाइल रिपेयरिंग और रोज़मर्रा की ज़रूरत की मोबाइल एक्सेसरीज़ — सब एक ही जगह।</p>
+      <div class="buttons">
+        <a class="btn" href="#services">हमारी सेवाएँ देखें</a>
+        <a class="btn outline" href="#contact">संपर्क करें</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-title"><h2>हमारी सेवाएँ</h2><p>आपके मोबाइल की ज़रूरतों के लिए भरोसेमंद मदद</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">🛠️</div><h3>Mobile Repairing</h3><p>मोबाइल की समस्या की जाँच और रिपेयरिंग सेवा।</p><ul><li>Display और touch की समस्या</li><li>Battery और charging issue</li><li>Speaker, mic और software issue</li></ul></article>
+        <article class="card"><div class="icon">📱</div><h3>New Mobile Phones</h3><p>नए स्मार्टफोन और अलग-अलग ब्रांड के मॉडल के बारे में जानकारी।</p><ul><li>नए मोबाइल मॉडल</li><li>फीचर्स और कीमत की जानकारी</li><li>उपलब्धता दुकान पर पूछें</li></ul></article>
+        <article class="card"><div class="icon">🎧</div><h3>Mobile Accessories</h3><p>मोबाइल के लिए उपयोगी एक्सेसरीज़।</p><ul><li>Charger और data cable</li><li>Earphones और Bluetooth</li><li>Back cover और tempered glass</li></ul></article>
+      </div>
+    </section>
+
+    <section class="products" id="mobiles">
+      <div class="section-title"><h2>New Mobile Phones</h2><p>मॉडल, स्टॉक और कीमत की जानकारी के लिए दुकान से संपर्क करें।</p></div>
+      <div class="grid">
+        <article class="product-card"><div class="product-icon">📱</div><h3>Android Smartphones</h3><p>अलग-अलग बजट और फीचर्स के विकल्प।</p><a class="small-btn" href="#contact">कीमत पूछें</a></article>
+        <article class="product-card"><div class="product-icon">✨</div><h3>Latest Models</h3><p>उपलब्ध नए मॉडल की जानकारी दुकान पर लें।</p><a class="small-btn" href="#contact">उपलब्धता पूछें</a></article>
+      </div>
+    </section>
+
+    <section id="accessories">
+      <div class="section-title"><h2>Mobile Accessories</h2><p>अपनी ज़रूरत की एक्सेसरीज़ के बारे में पूछें।</p></div>
+      <div class="grid">
+        <article class="product-card"><div class="product-icon">🔌</div><h3>Chargers & Cables</h3><p>चार्जर, USB केबल और data cable.</p></article>
+        <article class="product-card"><div class="product-icon">🎧</div><h3>Audio Accessories</h3><p>Earphones, headphones और Bluetooth devices.</p></article>
+        <article class="product-card"><div class="product-icon">🛡️</div><h3>Phone Protection</h3><p>Back covers और tempered glass.</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-box">
+        <span class="tag">VISIT OUR SHOP</span>
+        <h2 style="margin:15px 0 5px;color:var(--gold)">Shivam Mobile Shop</h2>
+        <p>📍 Sitapur, Uttar Pradesh</p>
+        <p>📞 <a href="tel:+919935902838">9935902838</a></p>
+        <p>मोबाइल रिपेयरिंग, नए मोबाइल और एक्सेसरीज़ के लिए हमसे संपर्क करें या दुकान पर आएँ।</p>
+        <div class="buttons">
+          <a class="btn" href="https://wa.me/919935902838" target="_blank" rel="noopener">WhatsApp पर पूछें</a>
+          <a class="btn outline" href="tel:+919935902838">Call करें</a>
+        </div>
+        <div class="note">नोट: दुकान का पूरा पता, असली प्रोडक्ट फोटो और कीमतें जोड़ने के बाद वेबसाइट ग्राहकों के लिए और बेहतर हो जाएगी।</div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Shivam Mobile Shop. All rights reserved.</footer>
+</body>
+</html>
